@@ -113,7 +113,8 @@ int t264_hwpm_extract_ip_ops(struct tegra_soc_hwpm *hwpm,
 			goto fail;
 		}
 	} else {
-		tegra_hwpm_err(hwpm, "Invalid IP %d for ip_ops", ip_idx);
+		tegra_hwpm_dbg(hwpm, hwpm_dbg_ip_register,
+				"Invalid IP %d for ip_ops", ip_idx);
 	}
 		break;
 
@@ -182,7 +183,8 @@ int t264_hwpm_extract_ip_ops(struct tegra_soc_hwpm *hwpm,
 	case T264_HWPM_IP_PMA:
 	case T264_HWPM_IP_RTR:
 	default:
-		tegra_hwpm_err(hwpm, "Invalid IP %d for ip_ops", ip_idx);
+		tegra_hwpm_dbg(hwpm, hwpm_dbg_ip_register,
+				"Invalid IP %d for ip_ops", ip_idx);
 		break;
 	}
 
